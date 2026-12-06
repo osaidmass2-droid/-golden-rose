@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#120d10">
+  <meta name="description" content="GOLDEN ROSE - مكياج، ساعات، عطور وحقائب في الطيبة - المثلث">
+  <title>GOLDEN ROSE | الجمال يبدأ من هنا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">GOLDEN ROSE · أناقتك تبدأ من التفاصيل</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="GOLDEN ROSE الصفحة الرئيسية">
+      <span class="brand-mark">✿</span>
+      <span><strong>GOLDEN ROSE</strong><small>BEAUTY · STYLE · ELEGANCE</small></span>
+    </a>
+    <nav class="main-nav" aria-label="القائمة الرئيسية">
+      <a href="#home">الرئيسية</a><a href="#shop">تسوّق</a><a href="#about">عن المتجر</a><a href="#contact">تواصل معنا</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="search-toggle" aria-label="بحث">⌕</button>
+      <button class="cart-button" id="cart-open">السلة <span id="cart-count">0</span></button>
+      <button class="menu-toggle" id="menu-toggle" aria-label="فتح القائمة">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">THE ART OF ELEGANCE</p>
+        <h1>لمسة من الجمال،<br><em>وتفاصيل تصنع الفرق.</em></h1>
+        <p class="hero-copy">اكتشفي عالم المكياج والعطور والساعات والحقائب في مكان واحد.</p>
+        <a class="gold-button" href="#shop">اكتشفي المجموعة <span>←</span></a>
+        <div class="hero-note"><span class="note-line"></span> الطيبة · المثلث</div>
+      </div>
+      <div class="hero-art" aria-label="تصميم زخرفي ذهبي">
+        <div class="hero-ring ring-one"></div><div class="hero-ring ring-two"></div>
+        <div class="hero-flower">✿</div>
+        <div class="hero-caption">GOLDEN<br><b>ROSE</b><small>EST. WITH LOVE</small></div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span>✧</span><p><b>اختيارات متنوعة</b><small>جمال وأناقة لكل يوم</small></p></div>
+      <div><span>◇</span><p><b>للرجال والنساء</b><small>مجموعات تناسب الجميع</small></p></div>
+      <div><span>♡</span><p><b>اهتمام بالتفاصيل</b><small>اختاري ما يشبهك</small></p></div>
+    </section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">CURATED FOR YOU</p><h2>تسوّقي مجموعتنا</h2></div>
+        <p>قطع مختارة لتكمّل إطلالتك وتفاصيل يومك.</p>
+      </div>
+      <div class="toolbar">
+        <div class="categories" id="categories">
+          <button class="category active" data-category="الكل">الكل</button>
+          <button class="category" data-category="مكياج">المكياج</button>
+          <button class="category" data-category="ساعات">الساعات</button>
+          <button class="category" data-category="عطور">العطور</button>
+          <button class="category" data-category="حقائب">الحقائب</button>
+        </div>
+        <input id="search-input" class="search-input" type="search" placeholder="ابحثي عن منتج..." aria-label="ابحثي عن منتج">
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+      <p class="empty-state hidden" id="empty-state">لم نعثر على منتجات مطابقة. جرّبي بحثاً آخر.</p>
+    </section>
+
+    <section class="editorial" id="about">
+      <div class="editorial-symbol">✿</div>
+      <div><p class="eyebrow">A LITTLE MORE YOU</p><h2>الجمال ليس شيئاً واحداً.<br><em>إنه أسلوبك الخاص.</em></h2>
+      <p>في GOLDEN ROSE جمعنا لكِ خيارات من المكياج والعطور والإكسسوارات والحقائب، لتجدي اللمسة التي تعبّر عنك.</p></div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <p class="eyebrow">COME SAY HELLO</p><h2>يسعدنا تواصلك معنا</h2>
+      <p>زورونا في الطيبة – المثلث، أو تواصلوا معنا للاستفسار عن المنتجات.</p>
+      <div class="contact-actions">
+        <a class="gold-button" href="https://www.google.com/maps/search/?api=1&query=الطيبة+المثلث" target="_blank" rel="noopener">موقعنا على الخريطة ↗</a>
+        <a class="outline-button" href="https://wa.me/" target="_blank" rel="noopener" id="whatsapp-link">تواصل عبر واتساب</a>
+      </div>
+      <small class="config-hint">أضيفوا رقم واتساب المتجر في ملف app.js لتفعيل رابط التواصل المباشر.</small>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="#">GOLDEN ROSE ✿</a><span>الطيبة · المثلث</span><span>© <span id="year"></span> GOLDEN ROSE. جميع الحقوق محفوظة.</span></footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="سلة المشتريات" aria-hidden="true">
+    <div class="drawer-heading"><h2>سلة مشترياتك</h2><button id="cart-close" class="close-button" aria-label="إغلاق">×</button></div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer"><div class="total-row"><span>المجموع</span><strong id="cart-total">₪0.00</strong></div><button class="gold-button checkout-button" id="checkout-button">إتمام الطلب عبر واتساب</button><small>الطلب غير نهائي حتى يتم تأكيده مع المتجر.</small></div>
+  </aside>
+
+  <dialog id="admin-dialog" class="admin-dialog">
+    <form id="admin-form" method="dialog">
+      <div class="drawer-heading"><h2>إضافة منتج تجريبي</h2><button class="close-button" value="cancel" aria-label="إغلاق">×</button></div>
+      <p class="admin-warning">هذه لوحة تجريبية تحفظ المنتجات على هذا الجهاز فقط، وليست لوحة إدارة آمنة للنشر العام.</p>
+      <label>اسم المنتج<input name="name" required maxlength="70"></label>
+      <label>القسم<select name="category"><option>مكياج</option><option>ساعات</option><option>عطور</option><option>حقائب</option></select></label>
+      <label>السعر (₪)<input name="price" type="number" min="0" step="0.5" required></label>
+      <label>رابط صورة المنتج<input name="image" type="url" placeholder="https://..."></label>
+      <button class="gold-button" type="submit">حفظ المنتج</button>
+    </form>
+  </dialog>
+
+  <button class="admin-trigger" id="admin-open" title="إضافة منتج تجريبي">＋</button>
+  <script src="app.js"></script>
+</body>
+</html>
