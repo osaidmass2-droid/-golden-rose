@@ -1,5 +1,5 @@
 // GOLDEN ROSE - storefront demo. Edit products and store settings below.
-const STORE_WHATSAPP = ""; // Example: "972501234567" (country code + number, digits only)
+const STORE_WHATSAPP = "050-6887100"; // Example: "972501234567" (country code + number, digits only)
 const CURRENCY = "₪";
 
 const starterProducts = [
